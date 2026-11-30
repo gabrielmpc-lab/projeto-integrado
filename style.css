@@ -262,6 +262,24 @@ a{
 .imagem-header-ipad{
     display: none;
 }
+.acesse-ipad{
+    display: none;
+}
+.camisetas-ipad{
+    display: none;
+}
+.sobre-vest-ipad{
+    display: none;
+}
+.creditos-ipad{
+    display: none;
+}
+.imagem-desk{
+    display: none;
+}
+.texto-header-desk{
+    display: none;
+}
 
 @media screen and (min-width: 768px){
         .menu{
@@ -272,13 +290,44 @@ a{
             display: flex;
             flex-direction: row;
             align-items: center;
-            gap: 30px;
-            margin-right: 8vw;
+            gap: 25px;
+            margin-right: 0vw;
+            margin-top: 1vh;
+        }
+
+        .acesse-ipad{
+            position: relative;
+            right: 2vw;
+            background-color: #E6C5AA;
+            width: 25vw;
+            height: 5vh;
+            border-radius: 30px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            border: 1px solid black;
+        }
+        .pc-ipad{
+            position: relative;
+            top: 2px;
+            width: 30px;
+        }
+        .text_{
+            position: relative;
+            top: 2px;
+            font-weight: bold;
+        }
+        .menuu .acesse-ipad::after{
+            display: none;
         }
         .menuu a{
             position: relative;
             color: white;
-            font-size: 22px;
+            font-size: 15px;
             font-weight: bold;
             font-family: Arial, Helvetica, sans-serif;
         }
@@ -410,4 +459,343 @@ a{
             font-size: 20px;
             font-weight: normal;
         }
+
+
+        .sobre-vest{
+            display: flex;
+            flex-direction: row;
+        }
+        .camisetas{
+            display: none;
+        }
+        .acessar{
+            display: none;
+        }
+        .texto-sobre{
+            display: none;
+            width: 35vw;
+        }
+        .texto{
+            display: none;
+        }
+        .camisetas-ipad{
+            display: flex;
+            width: 40vw;
+        }
+
+        .sobre-vest-ipad{
+            display: flex;
+            gap: 12vw;
+        }
+        .div-texto-ipad{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 40vw;
+            font-size: 20px;
+        }
+        .texto-sobre-ipad{
+            position: relative;
+            left: 5vw;
+        }
+
+        .sistema-gestao{
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        .laptop-ipad{
+            width: 100%;
+        }
+        .titulo-sistema-ipad{
+            position: absolute;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+            left: 5vw;
+            margin-bottom: 25vh;
+            color: white;
+            font-size: 40px;
+            gap: 20px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .pcc{
+            width: 6vw;
+        }
+        .descricao-sistema-ipad{
+            color: white;
+            position: absolute;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+            left: 6vw;
+            width: 60vw;
+            margin-bottom: 10vh;
+            font-size: 20px;
+            font-weight: normal;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .acessar-ipad{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: row;
+            position: absolute;
+            background-color: #E6C5AA;
+            width: 38vw;
+            height: 6vh;
+            border-radius: 30px;
+            left: 10vw;
+            margin-top: 10vh;
+            font-size: 25px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .seta-ipad{
+            position: relative;
+            top: 2px;
+            left: 3px;
+            width: 70px;
+        }
+        .text{
+            position: relative;
+            left: 8px;
+        }
+
+        .rodape{
+            border-top: 2px solid #E6C5AA;
+            margin-top: 0vh;
+            height: 25vh;
+            min-height: 25vh;
+            flex-shrink: 0;
+        }
+
+        .creditos-ipad{
+            background-color: black;
+            border-top: 2px solid #E6C5AA;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 10vh;
+            min-height: 10vh;
+            flex-shrink: 0;
+        }
+        .texto-creditos1{
+            position: relative;
+            left: 2vw;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .creditos-devs{
+            position: relative;
+            right: 3vw;
+            color: white;
+            font-size: 25px;
+            text-align: right;
+        }
+        .phoenix-dev{
+            color: #E6C5AA;
+        }
+
+        .camisetas-desk{
+            display: none;
+        }
+        .laptop-desk{
+            display: none;
+        }
+        .texto-sistema-desk{
+            display: none;
+        }
+}
+
+
+@media screen and (min-width: 1024px) {
+    
+    .imagem-desk{
+        margin-top: 8vh;
+        display: flex;
+        width: 100%;
+    }
+    .imagem-header-ipad{
+        display: none;
+    }
+
+    .texto-header-mbl{
+        display: none;
+    }
+
+    .texto-header-desk{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        left: 5vw;
+        color: white;
+        font-size: 60px;
+        gap: 5vh;
+    }
+    .moda-desk{
+        font-weight: bold;
+        font-size: 80px;
+        width: 40vw;
+    }
+    .roupas-desk{
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: normal;
+        width: 30vw;
+    }
+    .acesse-desk{
+        background-color: #E6C5AA;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: row;
+        width: 25vw;
+        height: 10vh;
+        border-radius: 45px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 40px;
+    }
+    
+    .acesse-ipad{
+        width: 15vw;
+    }
+    .menuu a{
+        font-size: 25px;
+    }
+    .cabecalho{
+        height: 10vh;
+    }
+    .nome{
+        font-size: 70px;
+    }
+
+    .serviços-header{
+        height: 25vh;
+    }
+    
+    .entrega{
+        gap: 25px;
+    }
+    .entrega-local-ipad{
+        font-size: 30px;
+    }
+    .texto-entrega-ipad{
+        width: 11vw;
+    }
+
+    .qualidade{
+        gap: 25px;
+        height: 20vh;
+    }
+    .qualidade-garantida-ipad{
+        font-size: 30px;
+    }
+    .texto-qualidade-ipad{
+        width: 11vw;
+    }
+
+    .compra{
+        gap: 30px;
+    }
+    .compra-segura-ipad{
+        font-size: 30px;
+    }
+    .texto-compra-ipad{
+        width: 11vw;
+        font-size: 20px;
+    }
+    
+    .camisetas-ipad{
+        display: none;
+    }
+    .camisetas-desk{
+        display: flex;
+        position: relative;
+        left: 2vw;
+    }
+    .div-texto-ipad{
+        position: relative;
+        left: 5vw;
+        font-size: 35px;
+        gap: 30px;
+    }
+    .texto-sobre-ipad{
+        position: relative;
+        left: 2.5vw;
+        font-size: 35px;
+        width: 33vw;
+    }
+
+    .laptop-ipad{
+        display: none;
+    }
+    .laptop-desk{
+        display: flex;
+        width: 100%;
+    }
+    .titulo-sistema-ipad{
+        left: 53vw;
+        margin-bottom: 45vh;
+        font-size: 65px;
+        width: 40vw;
+    }
+    .pcc{
+        position: relative;
+        top: 1.3vh;
+        width: 55px;
+    }
+    .texto-sistema-desk{
+        position: relative;
+        left: 52.5vw;
+        top: 0.1vh;
+        display: flex;
+        width: 25vw;
+        font-size: 35px;
+        text-align: center;
+    }
+    .texto--{
+        display: none;
+    }
+    .acessar-ipad{
+        margin-top: 25vh;
+        margin-left: 51.5vw;
+        width: 20vw;
+        height: 10vh;
+        border-radius: 50px;
+        background-color: #E6C5AA;
+    }
+
+    .rodape{
+        height: 40vh;
+    }
+    .vest-rodape{
+        font-size: 90px;
+    }
+    .insta{
+        width: 65px;
+        min-width: 65px;
+        flex-shrink: 0;
+    }
+    .in{
+       width: 85px; 
+    }
+    .twit{
+        width: 75px;
+    }
+    
+    .creditos-ipad{
+        height: 20vh;
+    }
+    .creditos-devs{
+        font-size: 40px;
+    }
+    .texto-creditos1{
+        font-size: 35px;
+    }
 }

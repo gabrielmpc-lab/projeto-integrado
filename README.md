@@ -5,8 +5,11 @@
 # *INTEGRANTES:*
 
 - ## [Isabela Nogueira](https://github.com/isabella2620)<br>
+    Realização da maior parte da landing page <br> Revisão dos documentos requisitados <br> Auxílio na arquitetura de rede
 - ## [André Bispo](https://github.com/Bispokkjsz)<br>
+    Realização do programa Python (em Streamlit) <br> Criação da inspiração usada para reproduzir a landing page <br> Documentou os requisitos dos sistemas python e html/css
 - ## [Gabriel Moreira](https://github.com/gabrielmpc-lab)
+    Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Edição da parte visual do repositório <br> Realizou parte da landing page (html/css)
 
 # **ETAPAS CONCLUÍDAS**
 

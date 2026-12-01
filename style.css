@@ -726,7 +726,6 @@ a{
         gap: 30px;
     }
     .texto-sobre-ipad{
-        display: none;
         position: relative;
         left: 2.5vw;
         font-size: 35px;

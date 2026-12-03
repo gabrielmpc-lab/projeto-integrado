@@ -5,11 +5,11 @@
 # *INTEGRANTES:*
 
 - ## [Isabela Nogueira](https://github.com/isabella2620)<br>
-    Realização da maior parte da landing page <br> Revisão dos documentos requisitados <br> Hospedeira das máquinas virtuais usadas na arquitetura de rede (ARI)
+    Realização da da landing page (html/css) <br> Revisão dos documentos requisitados <br> Hospedeira das máquinas virtuais usadas na arquitetura de rede (ARI)
 - ## [André Bispo](https://github.com/Bispokkjsz)<br>
-    Realização do programa Python (em Streamlit) <br> Criação da inspiração usada para reproduzir a landing page <br> Documentou os requisitos dos sistemas python e html/css
+    Realização do programa Python (em Streamlit) <br> Documentou os requisitos dos sistemas python e html/css <br> Auxílio na instalação das máquinas virtuais <br> Orientação no passo a passo da configuração da rede (ARI)
 - ## [Gabriel Moreira](https://github.com/gabrielmpc-lab)
-    Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Edição da parte visual do repositório <br> Realizou parte da landing page (html/css)
+    Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Edição da parte visual do repositório <br> Realização da configuração arquitetura da rede do projeto (ARI)
 
 # **ETAPAS CONCLUÍDAS**
 
@@ -27,8 +27,13 @@
 
 - ## [Landing pages - Wireframe](https://github.com/user-attachments/files/35107167/Landing.pages.-.Wireframe.pdf)
 
-
+  
 # *ARI:*
+
+- ## [Comandos utilizados no Terminal.pdf](https://github.com/user-attachments/files/35828395/Documentacao_Terminal_Vest.pdf)
+- ## [Prints da Configuração da Rede.pdf](https://github.com/user-attachments/files/35828526/Prints.da.Configuracao.da.Rede.pdf)
+
+
 
 # *SOP:*
 

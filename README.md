@@ -7,7 +7,7 @@
 - ## [Isabela Nogueira](https://github.com/isabella2620)<br>
     Realização da da landing page (html/css) <br> Revisão dos documentos requisitados <br> Hospedeira das máquinas virtuais usadas na arquitetura de rede (ARI)
 - ## [André Bispo](https://github.com/Bispokkjsz)<br>
-    Realização do programa Python (em Streamlit) <br> Documentou os requisitos dos sistemas python e html/css <br> Auxílio na instalação das máquinas virtuais <br> Orientação no passo a passo da configuração da rede (ARI)
+    Realização do programa Python (em Streamlit) <br> Documentou os requisitos dos sistemas python e html/css <br> Orientação no passo a passo da configuração da rede (ARI)
 - ## [Gabriel Moreira](https://github.com/gabrielmpc-lab)
     Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Edição da parte visual do repositório <br> Realização da configuração arquitetura da rede do projeto (ARI)
 

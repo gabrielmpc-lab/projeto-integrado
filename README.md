@@ -15,6 +15,9 @@
 
 # *LOPAL:*
 
+- ## [Landing pages - Wireframe](https://github.com/user-attachments/files/35107167/Landing.pages.-.Wireframe.pdf)
+ 
+
 # *LER:* <br> 
 
 - ## [Escopo do Projeto](https://docs.google.com/document/d/1HNGfTpRYYqhmliKOOpthIWnQM_46Lu-SLQdxniCVTw0/edit?tab=t.0)
@@ -22,9 +25,6 @@
 - ## [Regra de Negócio](https://github.com/user-attachments/files/35639445/VEST_RN_Regras_Negocio.pdf)
 - ## [Requisitos Não Funcionais](https://github.com/user-attachments/files/35639432/VEST_RNF_Requisitos_nao_funcionais.pdf)
 - ## [Requisitos Funcionais](https://github.com/user-attachments/files/35639404/VEST_Requisito_funcional.pdf)
-
-
-
 - ## [Landing pages - Wireframe](https://github.com/user-attachments/files/35107167/Landing.pages.-.Wireframe.pdf)
 
   

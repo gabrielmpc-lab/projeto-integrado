@@ -155,11 +155,3 @@ O desenvolvimento foi realizado por Gabriel Moreira e Isabela Nogueira.
 
 - [Repositório principal — Projeto Integrado VÉST](https://github.com/gabrielmpc-lab/projeto-integrado)
 - [Repositório da infraestrutura de rede](https://github.com/gabrielmpc-lab/rede-da-vest)
-
----
-
-# OBSERVAÇÕES
-
-- Os documentos e materiais originais foram mantidos sem alteração; este README apenas organiza e referencia os entregáveis.
-- O relatório de SOP foi elaborado separadamente a partir das informações fornecidas pela equipe.
-- Para que o link do relatório SOP funcione no GitHub, mantenha o arquivo `Relatorio_SOP_VEST.docx` dentro da pasta `docs` do repositório, conforme o caminho indicado acima.

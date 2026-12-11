@@ -133,7 +133,8 @@ Esta etapa teve caráter complementar: o foco principal do trabalho de infraestr
 
 ### Material
 
-- [Relatório de Sistemas Operacionais — SOP (DOCX)](docs/Relatorio_SOP_VEST.docx)
+- [Relatório de Sistemas Operacionais — SOP (DOCX)](https://github.com/user-attachments/files/36238599/Relatorio_SOP_VEST.pdf)
+
 
 **Participação:** Isabela Nogueira, André Bispo e Gabriel Moreira.
 

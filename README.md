@@ -113,9 +113,6 @@ A infraestrutura documentada utiliza serviços em contêineres, incluindo DNS, s
 - [Documentação dos comandos utilizados no Terminal (PDF)](https://github.com/user-attachments/files/35828395/Documentacao_Terminal_Vest.pdf)
 - [Prints da Configuração da Rede (PDF)](https://github.com/user-attachments/files/35828526/Prints.da.Configuracao.da.Rede.pdf)
 - [Repositório da infraestrutura de rede](https://github.com/gabrielmpc-lab/rede-da-vest)
-- [Arquivo docker-compose.yml](https://github.com/gabrielmpc-lab/rede-da-vest/blob/main/docker-compose.yml)
-- [Configuração do DNS — Corefile](https://github.com/gabrielmpc-lab/rede-da-vest/blob/main/dns/Corefile)
-- [Dockerfile da aplicação](https://github.com/gabrielmpc-lab/rede-da-vest/blob/main/app/Dockerfile)
 
 **Participação:** André Bispo, Gabriel Moreira e Isabela Nogueira.
 
@@ -149,8 +146,6 @@ O desenvolvimento foi realizado por Gabriel Moreira e Isabela Nogueira.
 - [Protótipo da Landing Page — Figma](https://www.figma.com/design/CxR5RfxuQQhKyliPZECAvf/Projeto-Integrado?node-id=0-1&p=f&t=H5a58v1SBmubwNA7-0)
 - [Wireframe da Landing Page (PDF)](https://github.com/user-attachments/files/35107167/Landing.pages.-.Wireframe.pdf)
 - [Landing Page publicada — GitHub Pages](https://gabrielmpc-lab.github.io/projeto-integrado/)
-- [Código HTML — index.html](https://github.com/gabrielmpc-lab/projeto-integrado/blob/main/index.html)
-- [Arquivos do projeto e estilos CSS](https://github.com/gabrielmpc-lab/projeto-integrado/tree/main)
 
 **Responsáveis:** Gabriel Moreira e Isabela Nogueira.
 

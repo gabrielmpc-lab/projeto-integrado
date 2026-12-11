@@ -9,7 +9,7 @@
 - ## [André Bispo](https://github.com/Bispokkjsz)<br>
     Realização do programa Python (em Streamlit) <br> Documentou os requisitos dos sistemas python e html/css <br> Orientação no passo a passo da configuração da rede (ARI)
 - ## [Gabriel Moreira](https://github.com/gabrielmpc-lab)
-    Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Edição da parte visual do repositório <br> Realização da configuração arquitetura da rede do projeto (ARI)
+    Organização de todos os documentos no repositório <br> Criação e compartilhamento do repositório <br> Realização da configuração arquitetura da rede do projeto (ARI)
 
 # **ETAPAS CONCLUÍDAS**
 

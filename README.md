@@ -82,7 +82,7 @@ vest/
 ### Materiais
 
 - **Código-fonte do sistema:** [Acessar a pasta vest no GitHub](https://github.com/gabrielmpc-lab/projeto-integrado/tree/main/vest)
-- **Repositório principal:** [Projeto Integrado — V'ÉST](https://github.com/gabrielmpc-lab/projeto-integrado)
+- **Repositório explicativo:** [Repositório explicativo adicional](https://github.com/Bispokkjsz/Sistema-Gestao-VEST)
 
 **Responsável principal:** André Bispo.
 

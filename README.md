@@ -155,3 +155,6 @@ O desenvolvimento foi realizado por Gabriel Moreira e Isabela Nogueira.
 
 - [Repositório principal — Projeto Integrado VÉST](https://github.com/gabrielmpc-lab/projeto-integrado)
 - [Repositório da infraestrutura de rede](https://github.com/gabrielmpc-lab/rede-da-vest)
+
+# VÍDEO DO PROJETO
+- [Vídeo no youtube](https://youtu.be/QSj0xJvr-HA?si=05UfyYHN36ki8NyX)

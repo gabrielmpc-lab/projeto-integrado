@@ -32,7 +32,7 @@ Mais do que construir um sistema de gestão, o projeto foi uma oportunidade de e
 
 # INTEGRANTES E CONTRIBUIÇÕES
 
-## [Isabela Nogueira](https://github.com/isabella2620)
+## [Isabella Nogueira](https://github.com/isabella2620)
 
 - **LIMA — Linguagem de Marcação:** desenvolvimento da Landing Page em HTML e CSS em conjunto com Gabriel Moreira.
 - **SOP — Sistemas Operacionais:** preparação do computador cliente com Windows 10 e Linux Debian.
